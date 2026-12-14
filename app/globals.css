@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --background: #0b0f1a;
+  --surface: #131a2a;
+  --surface-raised: #192235;
+  --foreground: #f8fafc;
+  --muted: #94a3b8;
+  --border: rgb(255 255 255 / 9%);
+  --brand: #2f80ed;
+  --gold: #f5b83d;
+  --win: #22c55e;
+  --loss: #ef4444;
+  --draw: #94a3b8;
+  --live: #f97316;
+  --team-main: #f5b83d;
+  --team-nexor: #ff6b57;
+  --community-cobeg: #3b82f6;
+  --community-efcob: #8b5cf6;
+  --community-gkec: #14b8a6;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --surface-raised: #f1f5f9;
+  --foreground: #0f172a;
+  --muted: #64748b;
+  --border: rgb(15 23 42 / 12%);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-brand: var(--brand);
+  --color-gold: var(--gold);
+  --color-win: var(--win);
+  --color-loss: var(--loss);
+  --color-draw: var(--draw);
+  --color-live: var(--live);
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-rajdhani);
+}
+
+* {
+  border-color: var(--border);
+}
+
+body {
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: var(--font-rajdhani), sans-serif;
+  font-weight: 600;
+}
